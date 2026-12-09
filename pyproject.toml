@@ -1,0 +1,16 @@
+[project]
+name = "calculadora_tasas_ve"
+version = "1.0.0"
+description = "Calculadora de Tasas BCV, Euro, Paralelo y Binance VE"
+requires-python = ">=3.11"
+dependencies = [
+    "flet>=1.0.0",
+    "requests",
+]
+
+[tool.flet]
+org = "com.tasasve"
+product = "Tasas VE"
+company = "Personal"
+app.module = "main"
+app.path = "src"
